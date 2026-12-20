@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dharshini@portfolio:~$</title>
+  <meta name="description" content="Developer portfolio of Dharshini — projects, skills, experience, and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <span class="prompt-user">dharshini</span><span class="prompt-at">@</span><span class="prompt-host">dev</span><span class="prompt-colon">:</span><span class="prompt-path">~</span><span class="prompt-symbol">$</span>
+        <span class="cursor" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#about"><span class="cmd-prefix">./</span>about</a>
+        <a href="#projects"><span class="cmd-prefix">./</span>projects</a>
+        <a href="#skills"><span class="cmd-prefix">./</span>skills</a>
+        <a href="#experience"><span class="cmd-prefix">./</span>experience</a>
+        <a href="#contact"><span class="cmd-prefix">./</span>contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <span id="theme-label">[light]</span>
+        </button>
+        <button id="menu-toggle" class="icon-btn mobile-only" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          [menu]
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero / Terminal Intro -->
+    <section class="hero terminal-window" aria-labelledby="hero-title">
+      <div class="terminal-bar">
+        <div class="terminal-dots" aria-hidden="true">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <span class="terminal-title">bash — 80x24</span>
+      </div>
+      <div class="terminal-body">
+        <p class="cmd-line"><span class="prompt">$</span> whoami</p>
+        <h1 id="hero-title" class="hero-name">Dharshini</h1>
+        <p class="hero-role">Software Developer &amp; Builder</p>
+
+        <p class="cmd-line"><span class="prompt">$</span> cat intro.txt</p>
+        <p class="hero-bio">
+          I build clean, reliable web applications and developer tools. Passionate about
+          problem-solving, modern web technologies, and writing maintainable code.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">ls ./projects</a>
+          <a href="#contact" class="btn btn-secondary">./contact.sh</a>
+          <a href="https://github.com/dharshini211107" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">github &nearr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="section-header">
+        <span class="section-cmd">$ cat about.md</span>
+        <h2>About</h2>
+      </div>
+      <div class="card about-grid">
+        <div class="about-text">
+          <p>
+            Hi! I'm <strong>Dharshini</strong>, a developer focused on building fast, accessible,
+            and thoughtful software. I enjoy exploring full-stack development, automating workflows,
+            and turning ideas into working products.
+          </p>
+          <p>
+            When I'm not coding, I'm learning new technologies, contributing to projects,
+            and sharpening my fundamentals in data structures, algorithms, and system design.
+          </p>
+        </div>
+        <div class="about-meta">
+          <div class="meta-row"><span class="meta-key">location:</span> <span class="meta-val">"India"</span></div>
+          <div class="meta-row"><span class="meta-key">status:</span> <span class="meta-val status-open">"Open to opportunities"</span></div>
+          <div class="meta-row"><span class="meta-key">focus:</span> <span class="meta-val">"Full-Stack &amp; Web"</span></div>
+          <div class="meta-row"><span class="meta-key">github:</span> <span class="meta-val"><a href="https://github.com/dharshini211107" target="_blank" rel="noopener noreferrer">@dharshini211107</a></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <span class="section-cmd">$ ls -la ./projects</span>
+        <h2>Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-index">01</span>
+            <div class="project-links">
+              <a href="https://github.com/dharshini211107/Dharshini-portfolio1" target="_blank" rel="noopener noreferrer">repo &nearr;</a>
+            </div>
+          </div>
+          <h3>Developer Portfolio</h3>
+          <p>
+            A zero-dependency, terminal-inspired personal portfolio built with semantic HTML,
+            CSS custom properties, and vanilla JavaScript.
+          </p>
+          <ul class="tag-list">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-index">02</span>
+            <div class="project-links">
+              <a href="https://github.com/dharshini211107" target="_blank" rel="noopener noreferrer">repo &nearr;</a>
+            </div>
+          </div>
+          <h3>Task &amp; Workflow CLI</h3>
+          <p>
+            A lightweight command-line productivity tool for managing daily tasks,
+            tags, and priorities directly from the terminal.
+          </p>
+          <ul class="tag-list">
+            <li>Python</li>
+            <li>CLI</li>
+            <li>JSON</li>
+          </ul>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-index">03</span>
+            <div class="project-links">
+              <a href="https://github.com/dharshini211107" target="_blank" rel="noopener noreferrer">repo &nearr;</a>
+            </div>
+          </div>
+          <h3>Full-Stack Web App</h3>
+          <p>
+            An interactive web application featuring RESTful APIs, responsive UI,
+            and clean state management.
+          </p>
+          <ul class="tag-list">
+            <li>JavaScript</li>
+            <li>Node.js</li>
+            <li>REST API</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="section-header">
+        <span class="section-cmd">$ cat skills.json</span>
+        <h2>Skills &amp; Tech Stack</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="card skill-group">
+          <h3>// Languages</h3>
+          <ul class="skill-list">
+            <li>JavaScript (ES6+)</li>
+            <li>Python</li>
+            <li>HTML5 &amp; CSS3</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+        <div class="card skill-group">
+          <h3>// Frameworks &amp; Tools</h3>
+          <ul class="skill-list">
+            <li>Git &amp; GitHub</li>
+            <li>Node.js</li>
+            <li>React</li>
+            <li>VS Code &amp; Linux CLI</li>
+          </ul>
+        </div>
+        <div class="card skill-group">
+          <h3>// Core Concepts</h3>
+          <ul class="skill-list">
+            <li>Data Structures &amp; Algorithms</li>
+            <li>Responsive Web Design</li>
+            <li>RESTful APIs</li>
+            <li>Problem Solving</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Education Section -->
+    <section id="experience" class="section">
+      <div class="section-header">
+        <span class="section-cmd">$ git log --oneline experience</span>
+        <h2>Experience &amp; Education</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="card timeline-item">
+          <div class="timeline-meta">
+            <span class="commit-hash">a1b2c3d</span>
+            <span class="timeline-date">2024 — Present</span>
+          </div>
+          <h3>Computer Science &amp; Engineering</h3>
+          <p class="timeline-org">University / College</p>
+          <p>
+            Studying core computer science subjects including algorithms, databases,
+            operating systems, and software engineering while building personal projects.
+          </p>
+        </div>
+
+        <div class="card timeline-item">
+          <div class="timeline-meta">
+            <span class="commit-hash">e4f5g6h</span>
+            <span class="timeline-date">2025</span>
+          </div>
+          <h3>Open Source &amp; Personal Projects</h3>
+          <p class="timeline-org">GitHub</p>
+          <p>
+            Designing and shipping web applications, experimenting with developer tooling,
+            and collaborating using Git workflows.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="section-header">
+        <span class="section-cmd">$ ./contact.sh</span>
+        <h2>Contact</h2>
+      </div>
+
+      <div class="card contact-grid">
+        <div class="contact-info">
+          <p>
+            Have a question, project idea, or opportunity? Send a message below or reach out
+            directly via GitHub.
+          </p>
+          <ul class="social-links">
+            <li><span class="meta-key">github:</span> <a href="https://github.com/dharshini211107" target="_blank" rel="noopener noreferrer">github.com/dharshini211107</a></li>
+            <li><span class="meta-key">email:</span> <a href="mailto:dharshini@example.com">dharshini@example.com</a></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">name</label>
+            <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-field">
+            <label for="email">email</label>
+            <input id="email" name="email" type="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-field">
+            <label for="message">message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Hello Dharshini..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">send_message()</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> Dharshini. Built with HTML, CSS &amp; JS.</span>
+      <a href="#top">cd ~ &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
