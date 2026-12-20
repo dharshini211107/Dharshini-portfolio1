@@ -1,66 +1,45 @@
-(() => {
-  const root = document.documentElement;
-  const themeToggle = document.getElementById("theme-toggle");
-  const themeLabel = document.getElementById("theme-label");
-  const menuToggle = document.getElementById("menu-toggle");
-  const nav = document.querySelector(".nav");
-  const contactForm = document.getElementById("contact-form");
-  const formStatus = document.getElementById("form-status");
-  const yearEl = document.getElementById("year");
+// Mobile navigation
+const menuToggle = document.getElementById("menu-toggle");
+const navMenu = document.getElementById("nav-menu");
 
-  if (yearEl) {
-    yearEl.textContent = new Date().getFullYear();
-  }
-
-  // Theme initialization
-  const savedTheme = localStorage.getItem("portfolio-theme") || "dark";
-  applyTheme(savedTheme);
-
-  function applyTheme(theme) {
-    root.setAttribute("data-theme", theme);
-    if (themeLabel) {
-      themeLabel.textContent = theme === "dark" ? "[light]" : "[dark]";
-    }
-  }
-
-  if (themeToggle) {
-    themeToggle.addEventListener("click", () => {
-      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      applyTheme(next);
-      localStorage.setItem("portfolio-theme", next);
-    });
-  }
-
-  // Mobile menu toggle
-  if (menuToggle && nav) {
+if (menuToggle && navMenu) {
     menuToggle.addEventListener("click", () => {
-      const isOpen = nav.classList.toggle("open");
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
+        const isOpen = navMenu.classList.toggle("active");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.textContent = isOpen ? "✕" : "☰";
     });
 
-    nav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        nav.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-      });
+    // Close menu after clicking a link
+    navMenu.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            navMenu.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.textContent = "☰";
+        });
     });
-  }
+}
 
-  // Contact form handler (client-side feedback)
-  if (contactForm && formStatus) {
-    contactForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const name = contactForm.name.value.trim();
-      const email = contactForm.email.value.trim();
-      const message = contactForm.message.value.trim();
+// Copyright year
+const year = document.getElementById("year");
 
-      if (!name || !email || !message) {
-        formStatus.textContent = "error: please fill out all fields.";
-        return;
-      }
+if (year) {
+    year.textContent = new Date().getFullYear();
+}
 
-      formStatus.textContent = `> message queued for ${name} (${email}).`;
-      contactForm.reset();
+// Dark / Light theme
+const themeToggle = document.getElementById("theme-toggle");
+
+if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+        document.body.classList.toggle("light-theme");
+
+        const isLight = document.body.classList.contains("light-theme");
+
+        themeToggle.textContent = isLight ? "🌙" : "☀️";
+        themeToggle.setAttribute(
+            "aria-label",
+            isLight ? "Switch to dark theme" : "Switch to light theme"
+        );
     });
-  }
-})();
+}
